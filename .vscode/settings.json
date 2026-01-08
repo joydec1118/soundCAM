@@ -1,0 +1,13 @@
+{
+  // 指定要用的 Python（你的 soundcam 環境）
+  "python.defaultInterpreterPath": "C:\\Users\\joyde\\anaconda3\\envs\\soundcam\\python.exe",
+
+  // 讓 VSCode 開 terminal 時預設就是 Command Prompt
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+
+  //（可選）明確告訴 Python 擴充套件你的 conda 在哪
+  "python.condaPath": "C:\\Users\\joyde\\anaconda3\\Scripts\\conda.exe",
+
+  // 確保在整合式終端機啟動時會自動啟用該環境
+  "python.terminal.activateEnvironment": true
+}
